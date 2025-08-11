@@ -49,6 +49,20 @@ yarn build
 
 ### Build Docker Images
 
+1. Webapp image:
+
 ```bash
-docker build -f ./.deploy/webapp/Dockerfile -t xpert-ai/xpert-webapp-demo:latest .
+docker build -f ./.deploy/webapp/Dockerfile -t xpert-ai/xpert-webapp:latest .
+```
+
+2. backend api image:
+
+```bash
+docker build -f ./.deploy/api/Dockerfile -t xpert-ai/xpert-api:latest .
+```
+
+3. olap engine iamge:
+
+```bash
+docker build -f .deploy/olap/Dockerfile -t xpert-ai/xpert-olap:latest .
 ```
